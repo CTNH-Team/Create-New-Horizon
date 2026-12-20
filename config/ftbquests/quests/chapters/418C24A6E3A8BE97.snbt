@@ -22,89 +22,52 @@
 		}
 		{
 			dependencies: ["6C02EE976B37E747"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】月球之旅"
 			id: "752F4FD6CF508677"
-			rewards: [{
-				count: 1008
-				id: "2D53DD29552354BA"
-				item: "ad_astra:moon_stone"
-				type: "item"
-			}]
 			subtitle: "并没有月兔"
 			tasks: [{
 				id: "05C769BFF0B39581"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_1_rocket"
-					tag: { }
-				}
-				type: "item"
+				type: "checkmark"
 			}]
-			title: "月球之旅"
 			x: -24.0d
 			y: -7.0d
 		}
 		{
 			dependencies: ["752F4FD6CF508677"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】二阶火箭"
 			id: "2808F9BC44C268B0"
-			rewards: [{
-				count: 1008
-				id: "3DF01D10B98FF251"
-				item: "ad_astra:mars_stone"
-				type: "item"
-			}]
 			subtitle: "对火星石的分析告诉我们火星上曾经确实有生命"
 			tasks: [{
 				id: "4F8E8E9CE9FCAD9A"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_2_rocket"
-					tag: { }
-				}
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -22.0d
 			y: -7.0d
 		}
 		{
 			dependencies: ["2808F9BC44C268B0"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】三阶火箭"
 			id: "70E031602D7868A5"
-			rewards: [{
-				count: 1008
-				id: "65E9A433180B92C2"
-				item: "ad_astra:venus_stone"
-				type: "item"
-			}]
 			subtitle: "压力过大"
 			tasks: [{
 				id: "0A38E039140C01C1"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_3_rocket"
-					tag: { }
-				}
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -20.0d
 			y: -7.0d
 		}
 		{
 			dependencies: ["70E031602D7868A5"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】四阶火箭"
 			id: "5826B4C71016568A"
-			rewards: [{
-				count: 1145
-				id: "6F0D8C65D7D25420"
-				item: "ad_astra:glacio_stone"
-				type: "item"
-			}]
 			subtitle: "所以说为什么霜源会有中子素矿藏？"
 			tasks: [{
 				id: "5C47000E93612AA9"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_4_rocket"
-					tag: { }
-				}
-				type: "item"
+				type: "checkmark"
 			}]
 			x: -18.0d
 			y: -7.0d

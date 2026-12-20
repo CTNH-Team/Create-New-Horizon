@@ -103,11 +103,8 @@
 				"07968A97D7CE73D4"
 				"0BEC16413DB8A078"
 			]
-			icon: {
-				Count: 1
-				id: "ad_astra:tier_3_rocket"
-				tag: { }
-			}
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】三阶火箭与燃料"
 			id: "45FF43F43BAC87F0"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -116,15 +113,6 @@
 				type: "random"
 			}]
 			tasks: [
-				{
-					id: "1B487EB02C3B9D33"
-					item: {
-						Count: 1
-						id: "ad_astra:tier_3_rocket"
-						tag: { }
-					}
-					type: "item"
-				}
 				{
 					id: "35FDF8451154B2C8"
 					item: "ctnhcore:dense_hydrazine_mixed_fuel_bucket"
@@ -136,6 +124,8 @@
 		}
 		{
 			dependencies: ["45FF43F43BAC87F0"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】造访金星"
 			id: "40AA9B96695831CF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -144,11 +134,8 @@
 				type: "random"
 			}]
 			tasks: [{
-				dimension: "ad_astra:venus"
-				icon: "ad_astra:venus_globe"
 				id: "15D87EEEA7218F96"
-				title: "造访金星"
-				type: "dimension"
+				type: "checkmark"
 			}]
 			x: -1.0d
 			y: -14.5d
@@ -257,6 +244,8 @@
 		}
 		{
 			dependencies: ["45FF43F43BAC87F0"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】踏入水星"
 			id: "687AF4CCD52B0FE6"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -265,11 +254,8 @@
 				type: "random"
 			}]
 			tasks: [{
-				dimension: "ad_astra:mercury"
-				icon: "ad_astra:mercury_globe"
 				id: "3068BBEAE1544360"
-				title: "踏入水星"
-				type: "dimension"
+				type: "checkmark"
 			}]
 			x: -2.0d
 			y: -14.5d
@@ -518,6 +504,8 @@
 		}
 		{
 			dependencies: ["07968A97D7CE73D4"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】下界合金宇航服"
 			id: "337CD691039A1E83"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -526,72 +514,10 @@
 				type: "random"
 			}]
 			subtitle: "你必须拥有它，不然你在金星会死"
-			tasks: [
-				{
-					id: "341D76F512FCFE3F"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:netherite_space_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "24C0A64638F12EFE"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:netherite_space_suit"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "120454E68D6D503D"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:netherite_space_pants"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "55868300D1FAF931"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:netherite_space_boots"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "341D76F512FCFE3F"
+				type: "checkmark"
+			}]
 			x: -2.0d
 			y: -13.5d
 		}

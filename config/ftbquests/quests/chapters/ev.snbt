@@ -398,6 +398,8 @@
 				"56DC080E3FC4D9B0"
 				"2C20BD5832059B12"
 			]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】二阶火箭与燃料"
 			id: "39C4AFD7B0736FD6"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -406,15 +408,6 @@
 				type: "random"
 			}]
 			tasks: [
-				{
-					id: "159CF1C113A1CDE6"
-					item: {
-						Count: 1
-						id: "ad_astra:tier_2_rocket"
-						tag: { }
-					}
-					type: "item"
-				}
 				{
 					id: "28485C49553871D6"
 					item: "ctnhcore:rp_1_mixed_fuel_bucket"
@@ -426,6 +419,8 @@
 		}
 		{
 			dependencies: ["39C4AFD7B0736FD6"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】飞往火星"
 			id: "277F8827A9281E7E"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -436,13 +431,9 @@
 			shape: "pentagon"
 			size: 1.5d
 			tasks: [{
-				dimension: "ad_astra:mars"
-				icon: "ad_astra:mars_globe"
 				id: "3F9C90357F1D5B06"
-				title: "飞往火星"
-				type: "dimension"
+				type: "checkmark"
 			}]
-			title: "飞往火星"
 			x: -6.5d
 			y: -5.5d
 		}
@@ -916,6 +907,8 @@
 			y: -4.5d
 		}
 		{
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】星光桶"
 			id: "6CF8EDC7B351F67A"
 			subtitle: "可以在月球的陨石坑中找到"
 			tasks: [{

@@ -10,7 +10,7 @@ hash = "939c6ea30c3f6abd4c376789793dbafcf92895a33030899d110bbabcb92b4b0a"
 
 [[files]]
 file = "README_EN.md"
-hash = "3cdf8a1c3955923a769de8040fa8adc249e3dab73de111ea0ef2334539ae4fd1"
+hash = "951a8028109f56133b41ad8fa36249d364cb0bd0cc833055e09933992c8b59ad"
 
 [[files]]
 file = "config/ModernUI/D-DIN-PRO-400-Regular.ttf"
@@ -138,7 +138,7 @@ hash = "8dea2945143e4e9e5bb0c6460296ad42a45ad95518d75a9ae36e2645c1f1e2be"
 
 [[files]]
 file = "config/apotheosis/names.cfg"
-hash = "2f03989858f585307abd60b2df6b3c7d8e598c544ee554a4479260a2cb0537c2"
+hash = "799ec00d202a894f0ef2d32a035284be45846e9eb136da94d736dc76eb524d7b"
 
 [[files]]
 file = "config/apotheosis/potion.cfg"
@@ -510,7 +510,7 @@ hash = "c32c97b7523e451203380538fd8e32e34a4da7b221850e32261652bdebd86749"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "ce7026be37dc760ec01649901f3a2c8ef988f516085898a24d5881c24b468a56"
+hash = "473e8fc547116539b9b8b1c7e802532ddda86e639cbaa95d50dfcc45939a50c9"
 
 [[files]]
 file = "config/cataclysm/amethyst_crab_spawns.json"
@@ -706,7 +706,7 @@ hash = "ed25256ff6bd1be7c39d6a107dfe9ec516b66016deb96421e7cb392bf618bddf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/15B8D9F4A2A19BFA.snbt"
-hash = "815d0305cda36dad1568e1c2f33b7417916cc90653c231c9520d6e82d467a9af"
+hash = "dd4ffd04c64749ae44a381b18fd96d095aab64173745a56ca0664aa3a85c100f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/177DD3C4E2D1113C.snbt"
@@ -734,7 +734,7 @@ hash = "15ae55d2d84a33071739adc50e12dbb5d4890a710c46c1ec6f4d643542098fae"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/418C24A6E3A8BE97.snbt"
-hash = "36dfc51cfe0b723705da331d9b4324c9136b38aed7d708f013d9e75a8f162b76"
+hash = "28819f06e2d4a3dc6f39ba3eb4ff042ce73e07bce1c69bafb5447d03ee933bb3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/4408EF6F9E2E1624.snbt"
@@ -778,7 +778,7 @@ hash = "0e65fa15e861155de099bbf4e4de80d5f6ecd05366e61e392b14f56c282f7305"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/74D640CFCA75E891.snbt"
-hash = "0a4a0cfa350914cc534606d5f658916990d6badd6aa02657809ebdc87fea2d90"
+hash = "0786935d6c47d597e93fe5e8e5f224cb038dcd74a6a0f1debc5b3a087489ed4d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
@@ -790,19 +790,19 @@ hash = "78f05b7df16ed23e6bbecc581ae523c0699f9c169753e5cb8526608f53773ce3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ev.snbt"
-hash = "a3dd29911a0476fb8fd093e9b53aa60590f1aa8f9f2419759fb3dd800c254559"
+hash = "2c65df25c311105fda839623d9234a093e5b5c9d531706beba479c4cc2401429"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hv.snbt"
-hash = "97382254aea44916708ef2c64b46665e4a7b9bb54836a0b363c6c439e4d95a46"
+hash = "92c824d0fc3955559b9e0010402c821e590bb999a2584772eac2b316bfa580d7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/iv.snbt"
-hash = "0f084ea94731c3cdffdeef90decacf223a339ae3d6f8d9e9a013d6ac71d9b478"
+hash = "0e37a08c591bbfb711ed28efb1ae6b79466a55eb40bc1fb2a78c4f75b1acb765"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/luv.snbt"
-hash = "b949fe516f1649f41c03969a1062ecaf45e0808d3b0c03bb459dec0caeaa1b8c"
+hash = "86c26ef35c4e4266f0f00dd620a84bebdcaa3303b516cd75c28318e15e9dd85b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/lv.snbt"
@@ -959,38 +959,6 @@ hash = "461553be9569be158f2745359962841fc5ae715d29db5274503ca61cbc5445c7"
 [[files]]
 file = "config/openloader/advanced_options.json"
 hash = "2ee7700b88371d21265000c50ef149c42863fd22e0ecbb5dc6af78fd7493fee8"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/structures/dungeon/moon/storage.nbt"
-hash = "86ac5f2480280f3505a5467da60e72f796917b0ad998da59cf70e89dcb7796d7"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/structures/temple/mars/mars_temple.nbt"
-hash = "b5141227e6dff6fa63dbb00868a860fc81c57cabbb75893c51c0d26d4f850589"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/fluids/tier_1_rocket_fuel.json"
-hash = "5470e5cfc18396d9dfd2ecc4e93f4e7e1edec06f2d3b170313c707fedf03c450"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/fluids/tier_1_rover_fuel.json"
-hash = "8c32ff532d78af5b7510e1b064924f78e0781c70d824222c3e005579c833b39c"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/fluids/tier_2_rocket_fuel.json"
-hash = "8512afe399ce84a0f0933c1fc67c79496a32467544598a4af654e428807f9475"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/fluids/tier_3_rocket_fuel.json"
-hash = "1331e2d85405694bce237fddd1395491834ce826af4b738ae869773272f13725"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/fluids/tier_4_rocket_fuel.json"
-hash = "faae73cf110862db4f2e61551b3696332af31647af876fc35fd24bd2dc135456"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ad_astra/tags/worldgen/biome/has_structure/oil_well.json"
-hash = "1df9a00ac318069a6f073c5d3d2cc3fe3d6ec60cbafabc41de7412ffd99ede8c"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ae2/loot_tables/blocks/flawless_budding_quartz.json"
@@ -1311,10 +1279,6 @@ hash = "ed098793dec550c37890d68b3dda9a15cf3bd81aa7b0c78c0886ba9ea6c9f010"
 [[files]]
 file = "config/openloader/data/kubejs/data/blood_magic/recipes/meteor/diamond.json"
 hash = "e0d5b16417554a50066b526e48ba33d3881c2b644d8370e23d7e2035cb52a4cf"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/blood_magic/recipes/meteor/gregtech.json"
-hash = "6bb5336ebba9c581c5ace8afc181f9d7da91d2449234fabd9207df2b397776f6"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/blood_magic/recipes/meteor/iron.json"
@@ -2673,20 +2637,8 @@ file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_enderman_head
 hash = "34c9a76e1f3b46d7eda3001688144bea1c3e32b7e7bdb6f40886eb77982c4869"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_glacian_ram_ice_shard.json"
-hash = "4b14847dd87711d32c3b5ba58577d39c5c42276682ae601473c270ffac41775a"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_horse_tallow.json"
 hash = "3614138356461b161ed21064cd2bd9efc25763bfc2f1a9273938b6df6d38efb1"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_mogler_hoglin_loin.json"
-hash = "26af6aaaf59c343181ae4f9b2a4c2d6422d3b53940a547d2e41978f873cd8c84"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_mogler_pyrotheum.json"
-hash = "b65ed75e4d5eb7ec00ba44c98233845590b9374b856612dfe1289cc9bd5694d3"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/add_pig_tallow.json"
@@ -2713,10 +2665,6 @@ file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/inject_bloodmagic
 hash = "e4f38134cab4a6a95ac522727c7ea85ab3050ccbb3505db773225e8772856f72"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/inject_hv_loot.json"
-hash = "65940a700dbbf2b62c3b3ce8dca84b4b068dce0fb6161afdfc27cfabfe6fac5e"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/inject_lv_loot.json"
 hash = "74c047a805861dce326c14a3f46731320af63dadf9224de59b0059484ebcb755"
 
@@ -2733,16 +2681,12 @@ file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/inject_steam_loot
 hash = "7077bebadb63e053ec3f9c84fd0186faae06115aed103d174beaaa83b12ae613"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/remove_ad_astra_ice_shard.json"
-hash = "cca5034e0dacbe0aa92d5797a5f60408986c15d81e4246a8c4cc8bd918064583"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/remove_chest_bloodmagic_strong_tau.json"
-hash = "21096558cc9b7446cf2d89abebf3e406e10dd07a73ef4a978caf5bcbcbe62f58"
+hash = "10aaf2ab905d582a2ceffc2ed4fb371ba64387f53adef258046b17741ee3ac3f"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/remove_chest_flint_and_steel.json"
-hash = "640394d3dda79845a8cb123c9eb7a8e1e670f98986d2af9edf2c0846a6046db9"
+hash = "7113195e81f87a092d184989de258947c659a9c4308dfe1548f92984bd273dba"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/remove_mechanical_nest_cut_copper.json"
@@ -2754,55 +2698,47 @@ hash = "c4700fd9562a4f35d4843c588f8c7897ca2be0814e606bda58455bbe9378fb9a"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_copper_alloy_ingot.json"
-hash = "e63ac9c899a270dc34f73660ee632c65b59cb424646334ee6de446d370fa4983"
+hash = "06be3f53d244f6c8307c7c9ca96de9067bcfccf727b20cb1ad3930612e29a392"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_dark_steel_ingot.json"
-hash = "0b8d292bc372b9a1d680edd5e1d5968c7111db68ae92120a305ea4e86dc373ab"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_desh_ingot.json"
-hash = "9d88671d5683da98fef75dcdd8e9e723fd151670504cfe91fb39e3954e5faf0d"
+hash = "9a0c646d9ca714916e36e66923109f8e319ba97592290ec872aa75aac2218e93"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_gold_block.json"
-hash = "3ac653287b339e3937b3d7c637ea9518e638e989551dbbddd56bc711c12fa17f"
+hash = "8b4dfb5eda71f2242bcbb2df509ee2fb52954a5f876c79245ef1e7fb1ab186e8"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_gold_ingot.json"
-hash = "00ad3947d81fce81b7c28c6e2536a31ac8e1fcec685143c09b4fefa593e19f5b"
+hash = "fab4f2b12df3d8a8c3edc11e54e8943e5a93621f2cbc06d897b55302c498ce56"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_gold_nugget.json"
-hash = "7354c73a6fd417c87b877c9741e371d8bb43916c78cc31c16ae0e7b64542402b"
+hash = "40bc0cf1d8ba0d5271cffd794251161b8825845af01f2ffd79d4fc9305a04a10"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_gold_ore.json"
-hash = "f447aba14cd2e2e33962ee8ddf648df155e9d54cf8a5d5d372017fcf5ec34ccf"
+hash = "a8cb3746a3837ef2b496a590e86f6dd698d16a8bdca2dd35195fe640c141f0a1"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_pulsating_alloy_ingot.json"
-hash = "a27403c32371e1b7ad0c0e2ddfd6e4fb0d8e9ae0103e3f35711b6d3e0c544f82"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_raw_desh.json"
-hash = "14fa1661f627bc196e7d73f4445b941504067815cff87c992b8a451716aa150c"
+hash = "afcc351faf2fc362136b7cd41a75b0858304dd59510286c1042553c3aa6320a6"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_raw_gold.json"
-hash = "c65d8b98a66f8aebe3ec63623dd1b460cce1fe7e2070a2f63b542d626fd61f96"
+hash = "b698dbaca04ef9d011786b60c93b21e9963c6093eaa1fcedeef7f3243aebacb4"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_redstone_alloy_ingot.json"
-hash = "b5745f44f27f574f39b2cae1821e6ab1dcc8a3ae76dd33dd8bc010624c592b42"
+hash = "3223dd04265ae883f36b97879bd47f14b84b8574fe940026f71270e1e5f8a091"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_vibrant_alloy_ingot.json"
-hash = "c7d7ff4be33088f61fa17bf0f3b487b614262309500098545979cf163c2a9acd"
+hash = "f351e03909b53c79b6661590be58d6865c079df09e41ceb11df59c59e1b30af0"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_chest_wood_gear.json"
-hash = "1003e5354153de05c7bdfa4661226a0ecc9d3514e8103c231a2d2cb2c11e9375"
+hash = "9060b16775fdd45039f87002fa9c1a850ce06241350a5e9de03c0a5f717ca709"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_modifiers/replace_piglin_gold_ingot.json"
@@ -2825,24 +2761,8 @@ file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/enderman_head
 hash = "82d5dc06be629760d584cf84402388faf159ebca67dbbe4b2f8eca3dffff5075"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/glacian_ram_ice_shard.json"
-hash = "f38cfbe3485b4bd4e4505b0cd0a2be6a90d590a4a098fdc23cc65e47b59e488f"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/hv.json"
-hash = "2f2a65abc44f58d6cac0d3b51851ba099efd691f706c8a1e61562cf1bedf5b00"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/lv.json"
 hash = "da44d335f1e2076af0b72c149bbd50fcab34e76016cd5303cff3c4db9d389c37"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/mogler_hoglin_loin.json"
-hash = "4bd01fa1e367cb316c148690026f0786998ed4dbc0301141d45c0b0da9242cc2"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/mogler_pyrotheum.json"
-hash = "24f3e406053fecfd1a4913547cbf179fe6c424a9772c0ed415d25f24fa835622"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/ctnh/loot_tables/inject/mv.json"
@@ -3810,7 +3730,7 @@ hash = "81cda57774100d4a705c54b79479d9c88b306aea768ddc2828f32ca9b265f880"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/forge/loot_modifiers/global_loot_modifiers.json"
-hash = "ae84071af275aa092c8d4f092ff214500958c34b429cc742259329e0b3aee5fa"
+hash = "8e0bc7fbf575686e7bc1afc5e6dd00f2740a6b2ce4793c59175048dbd230a707"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/forge/tags/items/dusts/quartz.json"
@@ -4577,10 +4497,6 @@ file = "config/openloader/data/kubejs/data/snowstructures/advancements/begining.
 hash = "7d9c98e0993cf8cfc9a3d66b04dd7d8014f187e497743cfab4c852dcccb8eb66"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/advancements/galaxy_rail.json"
-hash = "5ff87074aa873b5d771fb9b472738cdf02e0781a6dc005f53ed9d027bd55c882"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/advancements/jellyfish.json"
 hash = "b46c3bb6d68b21d51b465f5f165860b1f7df6ab07a53cb19be78c63a5f00d6af"
 
@@ -4607,10 +4523,6 @@ hash = "34f5875eb15ae295064d4ae1f70b9e10093829d7684b93a276f3966a627b0a94"
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/functions/begining.mcfunction"
 hash = "6beaecd9ba1e1965dbacfdd1c101dd4dd836157e1519f2f59e7035dd43a223b7"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/functions/galaxy_rail.mcfunction"
-hash = "c07ad657f53e9aaa0a237270a580f50c71203d378c62f01dd4f5918b87b960ec"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/functions/jellyfish.mcfunction"
@@ -4645,10 +4557,6 @@ file = "config/openloader/data/kubejs/data/snowstructures/structures/biome_speci
 hash = "0b78c567a4f0e64b69155b5869321a93d94bbd3f292cb0e49347cb6b9b0d78f4"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/structures/biome_specifics/orbit/galaxy_rail.nbt"
-hash = "e45d4e71a4f18feab06d91677a7d8f316724431f40a56bccb6d1ab33dc5d01bb"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/structures/biome_specifics/plains/lost_base.nbt"
 hash = "206788ecae806e3fc22ce5a918c9d77c085f01d97c4148a13beeefacacaa56c2"
 
@@ -4659,10 +4567,6 @@ hash = "d75a6027789cf23c722d6134b19446f5137272993408ad8e0bb1b29960b63e6f"
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/structures/biome_specifics/plains/lost_satellite.nbt"
 hash = "fe72407854d2d8e0188d8ee40e20f0578be147c444877dd3541f122ba428d3a9"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/biome/has_structure/galaxy_rail.json"
-hash = "630685d942b621947fbabef2185600624104e74d617954a47df7db97fdfe2950"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/biome/has_structure/jellyfish.json"
@@ -4685,10 +4589,6 @@ file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/biome/ha
 hash = "9fafd8c30c68ae7a4e2cc1a351e79d197532986050167f4f5f49088c602d3b39"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/structure/galaxy_rail.json"
-hash = "5592d55eaaba9d6128d73b008af74519acbe6a034cded2c3c648fec58ab7f70d"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/structure/jellyfish.json"
 hash = "14bde3df2733b7fb5e28ce79c04022c57026bf68c431d8cfa80ea8344e921b5c"
 
@@ -4709,10 +4609,6 @@ file = "config/openloader/data/kubejs/data/snowstructures/tags/worldgen/structur
 hash = "c7bd43172adbe8be803d7c9409916139387a205af119953d5dd617b4ec4ed22b"
 
 [[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/worldgen/structure/galaxy_rail.json"
-hash = "928bcaac7c83301fba34958ff497b911698842a6a6423d707be47e0e19e85ec1"
-
-[[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/worldgen/structure/jellyfish.json"
 hash = "030a4a9710c141c262cb3fdf3f8add0ae3b490e472cff55fdf9eeba5429bcc7b"
 
@@ -4731,10 +4627,6 @@ hash = "2c0b56ed2eeb802a38b88b53317fe035f01d80df4653371c8dfdf7ec33ceb3a1"
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/worldgen/structure/lost_satellite.json"
 hash = "cdd6c2313a68aef27376e17283ff11d3bdf26a9c1d43ae24ba8159e716245298"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/worldgen/structure_set/galaxy_rail.json"
-hash = "6f42fe1a83a6ebdd9b0755e4d6695593d1640de3b2de577ea9ba301f9e5f3a0d"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/worldgen/structure_set/jellyfish.json"
@@ -4763,10 +4655,6 @@ hash = "2a1cdba87e80934f22a712316f12ba374329167bdc4e086e5e00855a2026d776"
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/worldgen/template_pool/biome_specifics/nether_wastes/lost_nether_base.json"
 hash = "31b97e3f11f1fa9d558671a5c22bdf9f7cd5e5f076c2fd460df4aa61584b1e08"
-
-[[files]]
-file = "config/openloader/data/kubejs/data/snowstructures/worldgen/template_pool/biome_specifics/orbit/galaxy_rail.json"
-hash = "2c8ec875e8e62d56fca48e980a17e7dd17dbf423db8f64c9d573688d29823595"
 
 [[files]]
 file = "config/openloader/data/kubejs/data/snowstructures/worldgen/template_pool/biome_specifics/plains/lost_base.json"
@@ -5279,14 +5167,6 @@ hash = "edaf3d89c4caad023bec60f9568175cc52fb71041ea66ded41e6ff97c80ed21f"
 [[files]]
 file = "config/openloader/data/kubejs/pack.mcmeta"
 hash = "a27949afeee533c6e3e71dca90098a577002b5c3211a4b7ee46f386f1d4d049b"
-
-[[files]]
-file = "config/openloader/resources/kubejs/assets/ad_astra/lang/zh_cn.json"
-hash = "6178352353c9ab2993c64faf853603d8d676f9dca6ed5d1a068299f44994e493"
-
-[[files]]
-file = "config/openloader/resources/kubejs/assets/ad_astra_rocketed/lang/zh_cn.json"
-hash = "41e091c2ba79e787e750cf6160e06f266abcfbab99c6e6d8aedb45b09d702bd1"
 
 [[files]]
 file = "config/openloader/resources/kubejs/assets/ae2/lang/zh_cn.json"
@@ -6718,7 +6598,7 @@ hash = "69711a287e300e21c1babd996f25c57347879ce8f50915bd0210dd90c30e6344"
 
 [[files]]
 file = "config/openloader/resources/kubejs/assets/emi/index/stacks/1.json"
-hash = "3694b9e30eb8c752f2418a5006c90ccc740c9f9a998175c7e30fb11f84397036"
+hash = "d4fa7a328b0ef26008d6005ac953d5c09eabf1f093f2ce2298dfbad6407b3cbd"
 
 [[files]]
 file = "config/openloader/resources/kubejs/assets/enderio/lang/zh_cn.json"
@@ -8934,11 +8814,6 @@ hash = "821a8482e972a296f6e242d254631ffd7fe948652d041511a25d0fed3aec5272"
 metafile = true
 
 [[files]]
-file = "mods/ad-astra.pw.toml"
-hash = "1af166836d53ea019c269be0f82b282556e69f66efbff14e4355a014a9645b29"
-metafile = true
-
-[[files]]
 file = "mods/advanced-loot-info.pw.toml"
 hash = "8b12da636be7aa47b3d0c64ba513b490e4090504feb954cb753b12050d28ce5f"
 metafile = true
@@ -10025,7 +9900,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "8c5b614642308f34a6f5037af41e361efc25b88c005f8b2045596149d301ebd0"
+hash = "8359c3cc0be7ce339e93a5b89856d06577760cd12e600dea441180e1e8386d1f"
 
 [[files]]
 file = "resourcepacks/AE2-1.20.1-Guide-zh_CN_v2.0.zip"

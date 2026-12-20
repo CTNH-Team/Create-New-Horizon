@@ -6,26 +6,6 @@
       "terms": [
         {
           "condition": "forge:loot_table_id",
-          "loot_table_id": "ad_astra:chests/dungeon/moon/dungeon_chest"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "ad_astra:chests/dungeon/moon/large_dungeon_chest"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "ad_astra:chests/temple/mars/temple"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "ad_astra:chests/village/moon/blacksmith"
-        },
-        {
-          "condition": "forge:loot_table_id",
-          "loot_table_id": "ad_astra:chests/village/moon/house"
-        },
-        {
-          "condition": "forge:loot_table_id",
           "loot_table_id": "aether:chests/dungeon/bronze/bronze_dungeon"
         },
         {

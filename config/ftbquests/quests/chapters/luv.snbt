@@ -643,24 +643,16 @@
 		}
 		{
 			dependencies: ["14C08D2A44860C08"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】前往霜原星"
 			id: "4DE49DB87C6B5D1C"
 			tasks: [
-				{
-					id: "36CEC70CA40C89C0"
-					item: {
-						Count: 1
-						id: "ad_astra:tier_4_rocket"
-						tag: { }
-					}
-					type: "item"
-				}
 				{
 					id: "6D325AB267087D1D"
 					item: "ctnhcore:methylhydrazine_nitrate_rocket_fuel_bucket"
 					type: "item"
 				}
 			]
-			title: "前往霜原星"
 			x: -21.5d
 			y: -3.0d
 		}
@@ -872,13 +864,12 @@
 		}
 		{
 			dependencies: ["4DE49DB87C6B5D1C"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】霜原星！"
 			id: "419F454F08E12428"
 			tasks: [{
-				dimension: "ad_astra:glacio"
-				icon: "ad_astra:glacio_globe"
 				id: "77EB7E253643FBC1"
-				title: "霜原星！"
-				type: "dimension"
+				type: "checkmark"
 			}]
 			x: -21.5d
 			y: -4.0d

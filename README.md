@@ -56,7 +56,6 @@ All artwork (images, textures, models, animations, etc.) is licensed under the [
 
 - [暮色森林](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 - [天境](https://www.curseforge.com/minecraft/mc-mods/aether)
-- [Ad: Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)
 - [匠魂3](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)
 - [传说生存](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul)
 
@@ -95,7 +94,7 @@ All artwork (images, textures, models, animations, etc.) is licensed under the [
 在不影响平衡的基础上尽可能保留原生风味，同时设计了美观详细的任务指引（PS：在未来这部分内容会和科技进行结合）
 ![新生魔艺](config\openloader\resources\kubejs\assets\ctnh\textures\readme_image\ArsNouvaeu_1.gif)
 #### 冒险模块
-暮色森林（The Twilight Forest）、天境（The Aether）、星际（Ad Astra!）为整合包添加了多维度探索。也使用了神话（Apotheosis）强化了怪物的强度以及玩家的属性、同时使用了传说生存（Legendary Survival Overhaul）、沉浸式飞机（Immersive Aircraft）、为生存玩法增添更多的风味。  
+暮色森林（The Twilight Forest）、天境（The Aether）为整合包添加了多维度探索。也使用了神话（Apotheosis）强化了怪物的强度以及玩家的属性、同时使用了传说生存（Legendary Survival Overhaul）、沉浸式飞机（Immersive Aircraft）、为生存玩法增添更多的风味。
 冒险内容对科技发展会有帮助，玩家必须探索世界来收集需要的资源（矿物、生物等），但不会出现必须获得某种战利品或必须击败某个boss才能推进科技的情况。
 ![冒险1](config\openloader\resources\kubejs\assets\ctnh\textures\readme_image\adventure_1.gif)
 （冒险与农业爱好者的额外福利：制作出水晶催化剂即可跳过整条铂系金属处理产线）

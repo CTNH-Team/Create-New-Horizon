@@ -215,6 +215,8 @@
 		{
 			description: ["{    仔细观察发现，要想获得铂锭，铂系处理需要以谢尔顿矿开始，而谢尔顿矿只存在于外太空中，这样就产生了一个矛盾：&4造火箭需要上太空，上太空需要造火箭&r。这时，机智的你产生了一个想法，&a向外太空发射信号，向天祈求携带着外太空矿石的陨石落下&r，不就解决了这一问题吗？}"]
 			hide_dependency_lines: true
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】坠星仪式"
 			id: "2758CA5AD758482C"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -285,6 +287,8 @@
 			]
 			dependency_requirement: "one_completed"
 			description: ["{  该任务仅需完成一个前置即可解锁}"]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】起飞准备"
 			id: "66E49577299CA3D6"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -294,39 +298,25 @@
 			}]
 			size: 1.0d
 			subtitle: "这一刻你是否会回忆起儿时的梦想"
-			tasks: [
-				{
-					id: "263B08C2AA57FB8C"
-					item: {
-						Count: 1
-						id: "ad_astra:tier_1_rocket"
-						tag: { }
-					}
-					type: "item"
-				}
-				{
-					id: "65C78C8BD60FD71A"
-					item: "ad_astra:launch_pad"
-					type: "item"
-				}
-			]
-			title: "起飞准备"
+			tasks: [{
+				id: "263B08C2AA57FB8C"
+				type: "checkmark"
+			}]
 			x: -11.5d
 			y: 35.0d
 		}
 		{
 			dependencies: ["66E49577299CA3D6"]
 			dependency_requirement: "one_completed"
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】探索月球"
 			id: "3123CD3DCE3598C8"
 			shape: "gear"
 			size: 2.0d
 			subtitle: "这是ad的一小步，却是你的一大步"
 			tasks: [{
-				dimension: "ad_astra:moon"
-				icon: "ad_astra:moon_globe"
 				id: "74AC1AB43328B3C5"
-				title: "探索月球"
-				type: "dimension"
+				type: "checkmark"
 			}]
 			x: -7.5d
 			y: 35.0d
@@ -405,6 +395,8 @@
 			]
 			description: ["{当然，你也可以用神化的真空密封附魔来跳过航天服}"]
 			hide_details_until_startable: false
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】宇航服"
 			id: "16243C6CC9C1CD8A"
 			optional: true
 			rewards: [{
@@ -415,72 +407,10 @@
 			}]
 			size: 1.5d
 			subtitle: "可以直接用宇航服左键机器里的氧气"
-			tasks: [
-				{
-					id: "1535BCEA15D7660A"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:space_helmet"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "43BF84A53EEDD934"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:space_suit"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "68C9E3F045424409"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:space_pants"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-				{
-					id: "48CC090EDE3AA1E3"
-					item: {
-						Count: 1
-						ForgeCaps: {
-							"cold_sweat:item_insulation": {
-								Insulation: [ ]
-							}
-						}
-						id: "ad_astra:space_boots"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1535BCEA15D7660A"
+				type: "checkmark"
+			}]
 			x: -17.5d
 			y: 37.5d
 		}

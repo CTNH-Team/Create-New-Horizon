@@ -856,12 +856,13 @@
 			y: 5.0d
 		}
 		{
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】月球仪"
 			id: "1BE9637B0F353024"
 			subtitle: "有概率在月球的结构内找到"
 			tasks: [{
 				id: "45ABB768ACD17A20"
-				item: "ad_astra:moon_globe"
-				type: "item"
+				type: "checkmark"
 			}]
 			x: 64.0d
 			y: 5.0d

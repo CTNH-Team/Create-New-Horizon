@@ -57,7 +57,6 @@ The pack's main mods include Create, GregTech, Botania, Blood Magic, Biomancy 2,
 
 - [The Twilight Forest](https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest)
 - [The Aether](https://www.curseforge.com/minecraft/mc-mods/aether)
-- [Ad Astra](https://www.curseforge.com/minecraft/mc-mods/ad-astra)
 - [Tinkers' Construct 3](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct)
 - [Legendary Survival Overhaul](https://www.curseforge.com/minecraft/mc-mods/legendary-survival-overhaul)
 
@@ -95,7 +94,7 @@ We've added more rituals and Blood Magic multiblocks, including the Starfall Ope
 We've kept Ars Nouveau's native flavor as much as possible without harming game balance, while designing beautiful, detailed quest guidance. (Note: In the future, this content will be integrated with tech.)
 ![Ars Nouveau](config\openloader\resources\kubejs\assets\ctnh\textures\readme_image\ArsNouvaeu_1.gif)
 #### Adventure
-The Twilight Forest, The Aether, and Ad Astra add multi-dimensional exploration. Apotheosis strengthens monsters and player attributes, while Legendary Survival Overhaul and Immersive Aircraft add more flavor to survival gameplay.
+The Twilight Forest and The Aether add multi-dimensional exploration. Apotheosis strengthens monsters and player attributes, while Legendary Survival Overhaul and Immersive Aircraft add more flavor to survival gameplay.
 
 Adventure content helps tech progression — players must explore the world to gather the resources they need (ores, creatures, etc.) — but you will never be forced to obtain a specific drop or defeat a specific boss to advance in tech.
 ![Adventure 1](config\openloader\resources\kubejs\assets\ctnh\textures\readme_image\adventure_1.gif)

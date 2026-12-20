@@ -303,6 +303,8 @@
 				"{    水星及其轨道：16x}"
 				"{    霜原星及其轨道：32x}"
 			]
+			icon: "minecraft:barrier"
+			title: "【CTNH-Astral待迁移】光伏发电效率"
 			id: "5E9C58D5439EF42D"
 			subtitle: "来看说明"
 			tasks: [{
