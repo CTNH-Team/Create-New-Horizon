@@ -938,7 +938,7 @@ hash = "a36d39a9839c89469e8c57e05bfde54e4c4db67429439cb3face1bb3511f5263"
 
 [[files]]
 file = "config/krypton_hybrid-common.toml"
-hash = "38dd29d7f89c3fa8300aeb1e43a46b307b854721a13c8387fee9b03d25764e4d"
+hash = "1db93ea30321950f751220557e2a0a88e7d22692091e9bd7a10741026ef7c62f"
 
 [[files]]
 file = "config/krypton_hybrid.zdict"
@@ -9485,7 +9485,7 @@ metafile = true
 
 [[files]]
 file = "mods/krypton-hybrid.pw.toml"
-hash = "880aef6b4d778eb113c28715c1b50ce6c1bde85e47da26d9204d09c66d0168aa"
+hash = "51bc07195cc24d6857468449a4bc74a50412f7a92703c1beaf0d8b1652f60c8a"
 metafile = true
 
 [[files]]

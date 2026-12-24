@@ -1,13 +1,13 @@
 name = "Krypton Hybrid"
-filename = "Krypton Hybrid-1.20.1-forge-0.2.33.jar"
+filename = "Krypton Hybrid-1.20.1-forge-0.3.10.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "485d75aca3e4dc636c514abd59d02c33c140eecf"
+hash = "54a0fd690744073598845f7386526785acfbf595"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8101864
+file-id = 9296458
 project-id = 1474749

@@ -105,6 +105,7 @@
 	#If false, Krypton falls back to plain Zstd and logs a warning.
 	#Default: false
 	dict_required = true
+	dict_max_packet_bytes = 16384
 	#Capture serialized packet samples before Zstd compression for dictionary training.
 	#Only enable this temporarily while collecting representative traffic.
 	#Captured files may contain mod payload data. Do not publish them publicly.
@@ -181,7 +182,7 @@
 		#Range: 1 ~ 300
 		handshake_sec = 5
 		#Range: 1 ~ 300
-		login_sec = 10
+		login_sec = 30
 		#Range: 1 ~ 3600
 		play_sec = 30
 
@@ -350,6 +351,14 @@
 	#Enable compressed-byte broadcast caching.
 	#Default: true
 	enabled = true
+
+[tick_flush]
+	enabled = true
+
+[batch_frames]
+	enabled = false
+	max_packet_bytes = 16384
+	max_batch_bytes = 262144
 
 #Cross-tick Micro-batch Flush
 #Defers the end-of-tick flush by a few milliseconds to coalesce writes
