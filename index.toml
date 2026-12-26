@@ -9694,6 +9694,11 @@ hash = "ac8ae4bc1d5bde1f63f6497c82b251c533d4be67666cf5dc7d9ea75dd827c12c"
 metafile = true
 
 [[files]]
+file = "mods/questponder.pw.toml"
+hash = "8f864f8df6423d775c66a6faf6ef4a7d9880ea958f7136d62f15c365ed077042"
+metafile = true
+
+[[files]]
 file = "mods/radium-reforged.pw.toml"
 hash = "77fa86d36ada0d178545853f987f9e71128e1833c9c29ae62c436c09bdb31948"
 metafile = true
