@@ -1,13 +1,13 @@
 name = "QuestPonder"
-filename = "QuestPonder-0.1.0.jar"
-side = "client"
+filename = "QuestPonder-1.0.1.jar"
+side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "157269fa1859955cee371b1f56cd2cdd97a4aa0e"
+hash = "a7a7df6befa2c88a3eee9b90b9359002491729aa"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10504916
+file-id = 10643245
 project-id = 1892262
