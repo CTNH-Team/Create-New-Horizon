@@ -9584,11 +9584,6 @@ hash = "c30dae3f0b5f518632a6ace0717943efe86eb7a2e35758b0f1e25c8f0510f9ee"
 metafile = true
 
 [[files]]
-file = "mods/mythicbotany.pw.toml"
-hash = "546a1412504c5919e86503804de67ac9274171f2bcaf7d012ced0c51c37a0b82"
-metafile = true
-
-[[files]]
 file = "mods/nan-health-fixer.pw.toml"
 hash = "36171caa41840b84e2ccd3f99f1c86f10695fd671f81a084882f92aa1ad943e8"
 metafile = true
